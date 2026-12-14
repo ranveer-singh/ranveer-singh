@@ -1,212 +1,123 @@
 # 👋 Hi, I'm Ranveer Singh
 
-### Data Engineering Technical Lead | Quantexa Platform Architect | Big Data Specialist
+### Data Engineering Tech Lead · Quantexa Platform Architect · Big Data Specialist
 
-**13+ Years of Experience | Enterprise Data Engineering | Financial Crime Analytics | Scalable Data Architecture**
+📍 Amsterdam, Netherlands · 🧭 13+ years · 🔎 AML · KYC · Fraud Detection
 
-I am a Data Engineering Technical Lead with 13+ years of experience designing, developing, and delivering enterprise-scale Big Data platforms, distributed data processing solutions, and complex data engineering architectures.
+⚡ Scala · Apache Spark · Python · Azure 🏆 Quantexa Certified (3×) · Databricks Certified Data Engineer Professional
 
-My expertise spans the complete data engineering lifecycle, from solution architecture and technical design to implementation, performance optimization, production support, and platform evolution.
+I deliver end-to-end Quantexa projects for financial crime: from the data model and upstream and downstream data flows to out-of-the-box and custom solutions for fraud detection, backtesting and remediation. I also support infrastructure optimization, help developers and DevOps teams, and streamline releases and QBR processes. Before Quantexa, I spent years building Spark, Hadoop and real-time IoT data pipelines.
 
-Currently, I lead Data Engineering activities within the **Quantexa delivery ecosystem**, specializing in Entity Resolution, Network Generation, Scoring, Scorecards, Alerting,Tasks, ETL, and Fusion components. Quantexa Batch layer and Appilication layer.
-
-I combine hands-on engineering expertise with technical leadership, helping teams deliver production-grade solutions while addressing complex architectural challenges, platform dependencies, operational stability, and evolving business requirements.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranveer-singh-sajwan/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
 
 ---
 
 ## 🚀 What I Do
 
-- **Quantexa Engineering:** Design, develop, and optimize enterprise Quantexa solutions.
-- **Solution Architecture:** Address complex architectural challenges and develop solutions beyond standard out-of-the-box capabilities.
-- **Entity Resolution & Network Analytics:** Lead Entity Resolution, Network Generation, Scoring, Scorecards, and Alerting implementations.
-- **Big Data Engineering:** Develop scalable batch and streaming pipelines using Scala, Apache Spark, and Python.
-- **Technical Leadership:** Guide engineering teams, review technical designs, and drive engineering best practices.
-- **Delivery Management:** Participate in planning, estimation, delivery forecasting, and QBR processes.
-- **Platform Engineering:** Collaborate with infrastructure teams to improve platform stability and operational readiness.
-- **DevOps & Automation:** Build Azure DevOps workflows and CI/CD pipelines.
-- **Operational Excellence:** Support vulnerability management, LCM remediation, RUAT, backtesting, and production readiness.
-- **Financial Crime Technology:** Deliver solutions supporting AML, KYC, fraud detection, and financial crime analytics.
+- **Quantexa engineering & architecture** – Quantexa layers: the Batch layer (ETL, Fusion, Entity Resolution, Network Generation, Scoring, Alerting and Tasks) and the Application layer, including platform upgrades and solutions beyond out-of-the-box capabilities.
+- **Big data pipelines** – Batch and streaming with Scala, Apache Spark and Python
+- **Technical leadership** – design reviews, engineering standards, estimation and delivery planning
+- **Platform & DevOps** – CI/CD and Azure DevOps workflows, vulnerability and lifecycle remediation, production readiness (RUAT and backtesting)
 
 ---
 
-## 🛠️ Technical Expertise
+## 🛠️ Tech Stack
 
-### Quantexa & Financial Crime Technology
-`Quantexa 2.X` `Entity Resolution` `Network Generation` `Scoring` `Scorecards` `Alerting` `ETL` `Fusion` `AML` `KYC`
-
-### Programming & Data Engineering
-`Scala` `Python` `SQL` `PL/SQL` `Shell Scripting`
-
-### Big Data & Distributed Computing
-`Apache Spark` `Spark Streaming` `Databricks` `Hadoop` `Hive` `Apache Cassandra` `Elasticsearch`
-
-### Cloud & Platform Engineering
-`Microsoft Azure` `Azure DevOps` `Azure Event Hub` `Azure Blob Storage` `Azure IoT Hub` `CI/CD`
-
-### Data Integration & Orchestration
-`Apache NiFi` `MiNiFi` `Apache Airflow` `IBM DataStage` `ETL/DWH`
-
-### Databases & Data Formats
-`MySQL` `Oracle` `Teradata` `Parquet` `ORC` `Avro`
-
-### Architecture & Technical Leadership
-`Solution Architecture` `Technical Design Reviews` `Engineering Leadership` `Planning & Estimation` `QBR` `Platform Engineering` `Vulnerability Management` `LCM Remediation` `RUAT` `Backtesting`
-
-### Development & Collaboration
-`Git` `Jira` `IntelliJ IDEA` `Confluence`
-
----
-
-## 🏷️ Technology Badges
-
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Quantexa](https://img.shields.io/badge/Quantexa-Platform-4B286D?style=for-the-badge)
-
----
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Quantexa](https://img.shields.io/badge/Quantexa-Platform-4B286D?style=flat-square)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
+![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![NiFi](https://img.shields.io/badge/NiFi-728E9B?style=flat-square&logo=apachenifi&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## 💼 Professional Experience
 
-### Manager – Data Engineering Tech Lead
-**Infinium Consulting B.V. | Quantexa Delivery Team**
+### Infinium Consulting B.V.
+**Manager – Data Engineering Tech Lead**
+*January 2022 – Present | Amsterdam, Netherlands*
 
-January 2022 – Present | Amsterdam, The Netherlands
+Working as a Data Engineering Technical Lead at Infinium Consulting B.V., contributing to client delivery and internal projects.
 
-Leading Data Engineering activities within the Quantexa delivery ecosystem, driving technical architecture, implementation, engineering excellence, and platform improvements for enterprise-scale financial crime analytics solutions.
+#### Client Engagement: ING
+*June 2022 – Present | Amsterdam Area*
 
-**Quantexa Solution Architecture & Engineering**
+**Roles**
+- **Tech Lead – Data Engineering:** October 2023 – Present
+- **Senior Data Engineer:** June 2022 – September 2023
+
+**Responsibilities and contributions**
 - Lead the design, development, and optimization of Quantexa solutions for large-scale data processing and analytics.
-- Drive implementation of Entity Resolution, Network Generation, Scoring, Scorecards, Alerting, ETL, and Fusion components.
-- Address complex technical challenges and identify solutions where standard Quantexa out-of-the-box capabilities do not fully satisfy project requirements.
-- Review technical designs, code implementations, and solution architectures to ensure scalability, maintainability, and engineering best practices.
-- Act as a Quantexa subject matter expert and technical escalation point for complex engineering challenges.
+- Provide technical leadership across ETL, Fusion components, Entity Resolution, Network Generation, Scoring/Scorecards, Alerting, Tasks, Reporting.
+- Guide engineering teams, review technical designs and code, and promote architecture and development best practices.
+- Act as a subject matter expert and escalation point for complex technical challenges.
+- Work with business and technical stakeholders to deliver financial crime, fraud detection, AML, and KYC solutions.
+- Support planning, estimation, and quarterly business review (QBR) activities.
+- Identify and implement solutions for requirements not covered by Quantexa's out-of-the-box capabilities.
+- Support infrastructure and platform teams, vulnerability management, and lifecycle management (LCM) remediation.
+- Support RUAT and backtesting implementation.
+- Develop Azure DevOps CI/CD pipeline workflows and introduce process improvements to streamline development.
 
-**Technical Leadership & Delivery Management**
-- Provide technical leadership, guidance, and engineering direction to Quantexa development teams.
-- Participate in planning, estimation, delivery forecasting, and Quarterly Business Review (QBR) processes.
-- Collaborate with business stakeholders, architects, infrastructure teams, and delivery management to align technical implementation with business objectives.
-- Streamline engineering processes and introduce improvements to standardize and accelerate development activities.
-- Drive technical discussions, solution assessments, and engineering decision-making.
+**Key achievements**
+- 🔐 Built deployment pipelines that keep environment namespaces in a controlled, auditable state.
+- 🚢 Streamlined the delivery and release process.
+- ⚙️ Implemented dynamic priority allocation, so multiple use cases share the same infrastructure and resources go to the highest business priority first.
+- 🔄 Keep the Quantexa platform up to date, and worked on a critical major platform upgrade.
+- 📊 Designed scorecards for financial crime use cases.
+- 🕵️ Delivered fraud detection use cases that go beyond Quantexa's out-of-the-box solution.
 
-**Platform Engineering & DevOps**
-- Work closely with infrastructure and platform engineering teams to support platform stability, scalability, and operational readiness.
-- Design and implement CI/CD pipelines and Azure DevOps workflows to improve deployment automation and release management.
-- Support vulnerability management, security remediation, and lifecycle management (LCM) remediation activities.
-- Coordinate platform-related technical dependencies and support engineering teams in resolving infrastructure challenges.
+#### Internal Project: Quantexa
+*March 2024 – May 2024*
+**Role:** Data Engineer
+- Contributed as a Data Engineer to an internal Quantexa project.
 
-**Testing, Quality & Production Readiness**
-- Support the implementation and improvement of RUAT and backtesting processes.
-- Drive technical improvements to testing, validation, and release readiness.
-- Support production-grade implementation, operational stability, and continuous platform improvements.
-- Provide technical guidance during complex incident resolution and remediation activities.
+**Key technologies:** Quantexa, Scala, Apache Spark, Python, Azure DevOps, CI/CD
 
-**Financial Crime & Analytics**
-- Support AML, KYC, financial crime detection, and fraud analytics use cases.
-- Deliver scalable data engineering solutions supporting complex customer, transaction, and relationship analytics.
-- Collaborate with technical and business stakeholders to deliver reliable and high-quality Quantexa implementations.
+<details>
+<summary><b>Earlier experience</b></summary>
 
-**Key Technologies:** Quantexa, Scala, Apache Spark, Python, Azure DevOps, CI/CD, Entity Resolution, Network Generation, Scoring, AML, KYC.
+<br>
 
----
+**HCL Technologies** · Technical Lead
+*July 2021 – December 2021 | Bengaluru, India*
+Built proofs of concept for new telemetry data sources in the retail domain, plus data models and documentation.
 
-## Previous Professional Experience
+**Senvion India Pvt. Ltd.** · Senior Data Engineer
+*August 2018 – February 2021 | Bengaluru, India*
+Built a data platform for analytics and live dashboards: real-time ingestion with Azure IoT, Spark Streaming and Scala, orchestrated by Airflow, and batch ingestion with NiFi / MiNiFi from SCADA systems. Modelled data in MySQL and Cassandra.
 
-### Data Engineer / Technical Lead
-**HCL Technologies**
+**WNS Global Services** · Senior Data Engineer
+*February 2018 – July 2018 | Bengaluru, India*
+Delivered Spark / Hadoop / Hive proofs of concept and automated reporting pipelines that removed manual analyst work.
 
-July 2021 – December 2021 | Bengaluru, India
+**CGI Group Inc** · Software Engineer
+*December 2013 – January 2018 | Bengaluru, India*
+Worked on big data applications on Cloudera Hadoop (Spark, Hive, HDFS, MapReduce, Oozie, Sqoop). Built reusable workflow scripts and a log-monitoring tool that recovers failed processes automatically.
 
-- Developing PoCs for newly telemetry data sources related to retail domain.
-- Responsible for preparing Flowcharts, Data Modelling, and project related documents.
-
-### Career Sabbatical
-**Caregiver due to Pandemic**
-
-March 2021 – June 2021 | India
-
-### Senior Data Engineer
-**Senvion India Pvt. Ltd.**
-
-August 2018 – February 2021 | Bengaluru, India
-
-- Design and develop a Data platform for analytical applications, live dashboards, and downstream applications.
-- Responsible for preparing Flow Charts, Data Modelling, and project related documents.
-- Developed real-time ingestion using OPC, Azure IoT platform, spark streaming, Spark SQL using Scala, and Apache Airflow to manage job workflows.
-- Developed batch ingestion using various Apache NiFi & MiNiFi processors, edge modules, and python from various data sources including SCADA systems.
-- Design and maintaining data models in RDBMS (MySQL) and NoSQL (Cassandra) databases.
-
-### Senior Data Engineer
-**WNS Global Services (Bangalore)**
-
-February 2018 – July 2018 | Bengaluru, India
-
-- Developed PoCs in Bigdata space (Spark, Hadoop, Hive, etc) to showcase the capabilities to the client.
-- Designed and developed automated data pipelines to eliminate manual tasks done by analysts for reporting.
-- Automated ingestion from a wide variety of data sources such as Web Servers, In-house applications, RDBMS Databases, FTP servers, writing Stored Procedures, and optimized database queries and data models.
-
-### Software Engineer
-**CGI Group Inc (Bangalore)**
-
-December 2013 – January 2018 | Bengaluru, India
-
-- Worked on Cloudera Hadoop Distribution, used Spark, Hive, HDFS, Map Reduce, Ozzie, Sqoop, Python, and multiple Hadoop file formats.
-- Developed common workflow scripts for big data applications and an application that recovers the failed process automatically by monitoring the logs continuously.
-- Participates in the design, development, deployment, and support of big data applications.
-
----
-
-## 🏆 Certifications & Professional Credentials
-
-### Quantexa
-- **Quantexa Platform Architecture** – 2026
-- **Quantexa Certified Technology**
-- **Quantexa Certified Scoring Engineer**
-
-### Databricks
-- **Databricks Certified Data Engineer Professional** – 2026
-  - Credential ID: 189270930
-  - Valid until July 2028
+</details>
 
 ---
 
 ## 🎓 Education
 
-**Master of Science – Artificial Intelligence (Machine Learning)**  
-Liverpool John Moores University | 2023–2024
+- **Executive PG Programme in AI / ML**, IIIT Bangalore (2022–2023)
+- **B.Tech**, Computer Science and Engineering : Kumaon Engineering College (2009–2013)
 
-**Executive PG Programme – Artificial Intelligence (Machine Learning)**  
-IIIT Bangalore | 2022–2023
-
-**Bachelor of Technology**  
-Kumaon Engineering College | 2009–2013
-
----
-
-## 🌍 Languages
-
-- English – Professional
-- Hindi – Professional
-- German – Basic
+**Languages:** English (professional) · Hindi (professional) · Dutch (basic)
 
 ---
 
 ## 📫 Let's Connect
 
-I'm interested in collaborating and exchanging ideas around:
+I'm happy to talk about Quantexa architecture, big data and streaming, financial crime analytics, or cloud data platforms. Reach me on [LinkedIn](https://www.linkedin.com/in/ranveer-singh-sajwan/).
 
-- Quantexa Platform Architecture & Engineering
-- Big Data Engineering & Distributed Computing
-- Financial Crime Analytics, AML & KYC
-- Real-Time Data Processing & Streaming
-- Cloud Data Platforms & DevOps
-- Enterprise Data Architecture
-
-**GitHub:** [github.com/ranveer-singh](https://github.com/ranveer-singh)
-
----
-
-⭐ *Building scalable data ecosystems. Solving complex engineering challenges. Turning data into intelligence.*
+*Building scalable data ecosystems and turning data into intelligence.*
