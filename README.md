@@ -2,9 +2,9 @@
 
 ### Data Engineering Tech Lead · Quantexa Platform Architect · Big Data Specialist
 
-📍 Amsterdam, Netherlands · 🧭 13+ years · 🔎 AML · KYC · Fraud Detection
-
-⚡ Scala · Apache Spark · Python · Azure 🏆 Quantexa Certified (3×) · Databricks Certified Data Engineer Professional
+📍 Amsterdam, Netherlands · 🧭 13+ years · 🔎 AML · KYC · Fraud Detection<br>
+⚡ Scala · Apache Spark · Python · Azure<br>
+🏆 Quantexa Certified (3×) · Databricks Certified Data Engineer Professional
 
 I deliver end-to-end Quantexa projects for financial crime: from the data model and upstream and downstream data flows to out-of-the-box and custom solutions for fraud detection, backtesting and remediation. I also support infrastructure optimization, help developers and DevOps teams, and streamline releases and QBR processes. Before Quantexa, I spent years building Spark, Hadoop and real-time IoT data pipelines.
 
@@ -15,9 +15,9 @@ I deliver end-to-end Quantexa projects for financial crime: from the data model 
 
 ## 🚀 What I Do
 
-- **Quantexa engineering & architecture** – Quantexa layers: the Batch layer (ETL, Fusion, Entity Resolution, Network Generation, Scoring, Alerting and Tasks) and the Application layer, including platform upgrades and solutions beyond out-of-the-box capabilities.
-- **Big data pipelines** – Batch and streaming with Scala, Apache Spark and Python
-- **Technical leadership** – design reviews, engineering standards, estimation and delivery planning
+- **Quantexa engineering & architecture** – across the Batch layer (ETL, Fusion, Entity Resolution, Network Generation, Scoring, Alerting and Tasks) and the Application layer, including platform upgrades and solutions beyond out-of-the-box capabilities
+- **Big data pipelines** – batch and streaming with Scala, Apache Spark and Python
+- **Team guidance & delivery** – design reviews, engineering standards, estimation and delivery planning
 - **Platform & DevOps** – CI/CD and Azure DevOps workflows, vulnerability and lifecycle remediation, production readiness (RUAT and backtesting)
 
 ---
@@ -25,9 +25,9 @@ I deliver end-to-end Quantexa projects for financial crime: from the data model 
 ## 🛠️ Tech Stack
 
 ![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Quantexa](https://img.shields.io/badge/Quantexa-Platform-4B286D?style=flat-square)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
 ![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
@@ -39,6 +39,8 @@ I deliver end-to-end Quantexa projects for financial crime: from the data model 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Hive](https://img.shields.io/badge/Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
 
 ## 💼 Professional Experience
 
@@ -57,10 +59,15 @@ Working as a Data Engineering Technical Lead at Infinium Consulting B.V., contri
 
 **Responsibilities and contributions**
 - Lead the design, development, and optimization of Quantexa solutions for large-scale data processing and analytics.
-- Provide technical leadership across ETL, Fusion components, Entity Resolution, Network Generation, Scoring/Scorecards, Alerting, Tasks, Reporting.
+- Work across ETL, Fusion components, Entity Resolution, Network Generation, Scoring/Scorecards, Alerting, Tasks and Reporting.
 - Guide engineering teams, review technical designs and code, and promote architecture and development best practices.
 - Act as a subject matter expert and escalation point for complex technical challenges.
 - Work with business and technical stakeholders to deliver financial crime, fraud detection, AML, and KYC solutions.
+- Support multiple use cases at once, with a focus on business-critical items.
+- Work closely with business analysts to turn requirements into data mappings and business logic, especially for scoring implementation.
+- Handle change data capture so that updates in source systems reach the platform reliably and analysts work with current data.
+- Investigate critical issues and drive them through to remediation.
+- Support the downstream reporting systems that consume Quantexa output.
 - Support planning, estimation, and quarterly business review (QBR) activities.
 - Identify and implement solutions for requirements not covered by Quantexa's out-of-the-box capabilities.
 - Support infrastructure and platform teams, vulnerability management, and lifecycle management (LCM) remediation.
@@ -71,7 +78,7 @@ Working as a Data Engineering Technical Lead at Infinium Consulting B.V., contri
 - 🔐 Built deployment pipelines that keep environment namespaces in a controlled, auditable state.
 - 🚢 Streamlined the delivery and release process.
 - ⚙️ Implemented dynamic priority allocation, so multiple use cases share the same infrastructure and resources go to the highest business priority first.
-- 🔄 Keep the Quantexa platform up to date, and worked on a critical major platform upgrade.
+- 🔄 Keep the Quantexa platform up to date, including a critical major platform upgrade.
 - 📊 Designed scorecards for financial crime use cases.
 - 🕵️ Delivered fraud detection use cases that go beyond Quantexa's out-of-the-box solution.
 
